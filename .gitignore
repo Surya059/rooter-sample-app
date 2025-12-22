@@ -1,0 +1,79 @@
+# =========================
+# Android / Gradle
+# =========================
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Generated files
+bin/
+gen/
+out/
+build/
+
+# Gradle
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Keystore files (VERY IMPORTANT)
+*.jks
+*.keystore
+
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.log
+*.tmp
+
+# =========================
+# NDK / CMake
+# =========================
+.externalNativeBuild/
+.cxx/
+
+# =========================
+# Kotlin
+# =========================
+.kotlin/
+
+# =========================
+# Testing / Coverage
+# =========================
+coverage/
+*.ec
+
+# =========================
+# Firebase / Google Services
+# =========================
+google-services.json
+
+# =========================
+# Screenshots / Generated media
+# =========================
+captures/
+
+
+# OpenCV Android SDK (large)
+app/OpenCV/sdk/
+
