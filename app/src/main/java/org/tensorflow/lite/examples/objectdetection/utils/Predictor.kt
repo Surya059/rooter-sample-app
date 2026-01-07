@@ -237,7 +237,7 @@ class Predictor {
 					word.append("×")
 				}
 			}
-			r.label = word.toString()
+			r.label = word.toString().replace("\u2581", " ")
 			r.clsLabel = if (r.clsIdx == 1f) "180" else "0"
 		}
 		return results
